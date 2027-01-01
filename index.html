@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0;min-height:100vh}[hidden]{display:none!important}</style>
+<title>항공전자정보공학부 제12대 학생회 MORPH</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<style>
+/* layout: single phone column — route line from header to two large destinations */
+:root{--bg:#eef3f8;--card:#ffffff;--fg:#10233d;--sub:#52657f;--line:#c9d6e5;--accent:#1457b8;--on-accent:#ffffff;--chat:#ffd84a;--on-chat:#2a2100}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1626;--card:#13233a;--fg:#e8f0fa;--sub:#9db0ca;--line:#2a405e;--accent:#7fb2ff;--on-accent:#08182e;--chat:#ffd84a;--on-chat:#2a2100;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1626;--card:#13233a;--fg:#e8f0fa;--sub:#9db0ca;--line:#2a405e;--accent:#7fb2ff;--on-accent:#08182e;--chat:#ffd84a;--on-chat:#2a2100;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:"IBM Plex Sans KR",-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all}
+main{max-width:440px;margin:0 auto;padding-block:36px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+header{text-align:center}
+svg{display:block;width:100%;height:72px;margin-bottom:12px}
+.school{margin:0;color:var(--sub);font-size:14px;font-weight:500}
+h1{margin:4px 0 8px;font-size:clamp(23px,7vw,30px);line-height:1.3;text-wrap:balance}
+header p:last-child{margin:0;color:var(--sub);font-size:15px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.go{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:22px 20px;min-height:96px;text-decoration:none;font-size:19px;font-weight:700}
+.go span{min-width:0}
+.go small{display:block;font-size:13px;font-weight:400;margin-top:2px}
+.go b{font-size:24px}
+.chat .go{background:var(--chat);color:var(--on-chat)}
+.go:active{filter:brightness(.93)}
+button{width:100%;min-height:48px;border:0;background:transparent;color:var(--sub);font:500 14px inherit;font-family:inherit;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:-4px}
+.url{margin:0;padding:0 16px 12px;font-size:12px;color:var(--sub);word-break:break-all;user-select:all;text-align:center}
+footer{text-align:center;color:var(--sub);font-size:12px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.trio .go{flex-direction:column;justify-content:center;gap:2px;padding:16px 4px;border-radius:18px;background:var(--accent);color:var(--on-accent);font-size:clamp(15px,4.4vw,18px);text-align:center}
+.trio small{margin:0}
+h1{display:flex;flex-direction:column;align-items:center;gap:2px;margin:6px 0 10px;font-size:clamp(44px,15vw,60px);line-height:1.1;letter-spacing:.08em;text-indent:.08em;color:var(--accent)}
+h1 span{font-size:17px;font-weight:500;letter-spacing:0;text-indent:0;color:var(--fg)}
+.school{font-size:16px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 320 72" aria-hidden="true">
+<path d="M16 58 C 90 58, 150 14, 268 20" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="7 7"/>
+<circle cx="16" cy="58" r="6" fill="var(--accent)"/>
+<path transform="translate(284 21) rotate(4)" d="M18 0 L6 -3 L-4 -18 L-9 -18 L-4 -3 L-13 -3 L-17 -9 L-20 -9 L-18 0 L-20 9 L-17 9 L-13 3 L-4 3 L-9 18 L-4 18 L6 3 Z" fill="var(--accent)"/>
+</svg>
+<p class="school">항공전자정보공학부</p>
+<h1><span>제12대 학생회</span>MORPH</h1>
+<p>원하는 곳을 눌러 바로 이동하세요</p>
+</header>
+
+<section class="item chat">
+<a class="go" href="https://open.kakao.com/o/s2TaV03i" target="_blank" rel="noopener"><span>학부 오픈채팅<small>카카오톡 오픈채팅방 참여하기</small></span><b aria-hidden="true">→</b></a>
+<button type="button" data-url="https://open.kakao.com/o/s2TaV03i">링크 복사</button>
+<p class="url" hidden>https://open.kakao.com/o/s2TaV03i</p>
+</section>
+
+<nav class="trio" aria-label="학부 홈페이지">
+<a class="go" href="https://college.kau.ac.kr/web/index.do?siteFlag=eie_www" target="_blank" rel="noopener">항전정<small>홈페이지</small></a>
+<a class="go" href="https://college.kau.ac.kr/web/index.do?siteFlag=dcs_www" target="_blank" rel="noopener">컴공<small>홈페이지</small></a>
+<a class="go" href="https://college.kau.ac.kr/web/index.do?siteFlag=eee_www" target="_blank" rel="noopener">전기전자<small>홈페이지</small></a>
+</nav>
+
+<footer>학부 링크를 모아 둔 바로가기 페이지입니다</footer>
+</main>
+<script>
+document.querySelectorAll('button[data-url]').forEach(function(b){
+  b.addEventListener('click',function(){
+    var show=function(){var p=b.nextElementSibling;p.hidden=false;var r=document.createRange();r.selectNodeContents(p);var s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='아래 주소를 길게 눌러 복사하세요'};
+    if(!navigator.clipboard){show();return}
+    navigator.clipboard.writeText(b.dataset.url).then(function(){b.textContent='복사됐어요';setTimeout(function(){b.textContent='링크 복사'},1800)},show);
+  });
+});
+</script>
+
+</body>
+</html>
